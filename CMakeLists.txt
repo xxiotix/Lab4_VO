@@ -7,5 +7,4 @@ add_executable(Lab3 main.cpp
         utils.h
         utils.cpp
         colors.h
-        spanning_tree.h
-        combinatorial.h)
+)
